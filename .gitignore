@@ -6,3 +6,8 @@
 **/.vite
 **/__pycache__
 **/certs
+**/.DS_Store
+**/*.DotSettings.*
+**/*.swp
+**/.metadata
+
